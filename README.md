@@ -51,6 +51,7 @@ esptool.py --chip esp32s3 -p <PORT> -b 921600 write-flash 0x20000 firmware/StopW
 ```
 
 `firmware/*.sha256` holds its checksum. After flashing open the launcher and pick the app.
+Bundled third-party libraries and their licenses: see `THIRD_PARTY_NOTICES.md` (the image is built without the AGPL-licensed `app_kkavatar`).
 
 ## Web page
 
@@ -65,4 +66,4 @@ rebuild. To open it on a phone: connect to the watch's Wi-Fi AP and browse to `h
 
 ## License
 
-MIT — see [LICENSE](LICENSE) (Copyright (c) 2026 M5Stack Technology CO LTD).
+MIT — see [LICENSE](LICENSE) (Copyright (c) 2026 stefpappas and M5Stack Technology CO LTD).
