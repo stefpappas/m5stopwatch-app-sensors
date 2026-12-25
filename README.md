@@ -14,6 +14,10 @@ Sensors live dashboard for the M5Stack StopWatch (C152): opening the app raises 
 
 Wi-Fi SoftAP M5LIVE + built-in IMU, microphone, touch, buttons, PMIC battery info. Only one audio listener at a time.
 
+## Screenshots
+
+<img src="screenshots/sensors.png" width="230" alt="Sensors watch screen while the page is live">
+
 ## What is in this repo
 
 ```
