@@ -80,5 +80,5 @@ MIT — see [LICENSE](LICENSE) (Copyright (c) 2026 stefpappas and M5Stack Techno
 ## Support the project
 
 - ♥ **GitHub Sponsors:** https://github.com/sponsors/stefpappas
-- ☕ **Ko-fi:** see the sponsor buttons on the website
+- ☕ **Ko-fi:** https://ko-fi.com/watchapps
 - **Parts used / affiliate links:** https://m5stopwatch-apps.web.app/apps/sensors (buying through them supports development at no extra cost)
