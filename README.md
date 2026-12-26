@@ -51,12 +51,12 @@ esptool.py --chip esp32s3 -p <PORT> -b 921600 write-flash 0x20000 build/StopWatc
 
 ## Ready-to-flash firmware
 
-`firmware/StopWatch-UserDemo-full-20261225.bin` is a complete app image of the custom firmware
+`firmware/StopWatch-UserDemo-full-20261227.bin` is a complete app image of the custom firmware
 (includes this app plus all the other custom StopWatch apps, BLE MIDI etc.). Flash the app
 partition at `0x20000` — bootloader, partition table and NVS of the watch stay untouched:
 
 ```bash
-esptool.py --chip esp32s3 -p <PORT> -b 921600 write-flash 0x20000 firmware/StopWatch-UserDemo-full-20261225.bin
+esptool.py --chip esp32s3 -p <PORT> -b 921600 write-flash 0x20000 firmware/StopWatch-UserDemo-full-20261227.bin
 ```
 
 `firmware/*.sha256` holds its checksum. After flashing open the launcher and pick the app.
