@@ -51,16 +51,17 @@ esptool.py --chip esp32s3 -p <PORT> -b 921600 write-flash 0x20000 build/StopWatc
 
 ## Ready-to-flash firmware
 
-`firmware/StopWatch-UserDemo-full-20261227.bin` is a complete app image of the custom firmware
-(includes this app plus all the other custom StopWatch apps, BLE MIDI etc.). Flash the app
-partition at `0x20000` — bootloader, partition table and NVS of the watch stay untouched:
+The full firmware image (one flash, all custom apps) lives in its own repo:
+**[m5stopwatch-firmware](https://github.com/stefpappas/m5stopwatch-firmware)**.
 
 ```bash
-esptool.py --chip esp32s3 -p <PORT> -b 921600 write-flash 0x20000 firmware/StopWatch-UserDemo-full-20261227.bin
+git clone https://github.com/stefpappas/m5stopwatch-firmware
+esptool.py --chip esp32s3 -p <PORT> -b 921600 write-flash 0x20000 m5stopwatch-firmware/firmware/StopWatch-UserDemo-full-20261227.bin
 ```
 
-`firmware/*.sha256` holds its checksum. After flashing open the launcher and pick the app.
-Bundled third-party libraries and their licenses: see `THIRD_PARTY_NOTICES.md` (the image is built without the AGPL-licensed `app_kkavatar`).
+Flash the app partition at `0x20000` — bootloader, partition table and NVS of the watch stay untouched.
+After flashing open the launcher and pick the app. Bundled third-party libraries and their licences:
+see `THIRD_PARTY_NOTICES.md` (the image is built without the AGPL-licensed `app_kkavatar`).
 
 ## Web page
 
