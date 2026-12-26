@@ -1,8 +1,8 @@
 # m5stopwatch-app-sensors — M5Stack StopWatch app
 
-**Website:** https://m5stopwatch-apps.web.app/apps/sensors · **GitHub Pages mirror:** https://stefpappas.github.io/m5stopwatch-apps-site/apps/sensors.html
+**Website:** [m5stopwatch-apps.web.app/apps/sensors](https://m5stopwatch-apps.web.app/apps/sensors) · **GitHub Pages mirror:** [stefpappas.github.io/…/apps/sensors.html](https://stefpappas.github.io/m5stopwatch-apps-site/apps/sensors.html)
 
-See all seven apps, screenshots and articles: https://m5stopwatch-apps.web.app — source of the site: https://github.com/stefpappas/m5stopwatch-apps-site
+See all seven apps, screenshots and articles: [m5stopwatch-apps.web.app](https://m5stopwatch-apps.web.app) — source of the site: [m5stopwatch-apps-site](https://github.com/stefpappas/m5stopwatch-apps-site)
 
 
 Sensors live dashboard for the M5Stack StopWatch (C152): opening the app raises the open Wi-Fi AP **M5LIVE** and serves a web page at `http://192.168.4.1`. The page has one card per sensor with a toggle switch — accelerometer (x/y/z + live graph), gyroscope (x/y/z + graph), microphone (level dBFS, peak, 64-point oscilloscope, **Listen to mic** live audio playback and **Record** to WAV download), battery level / charging, touch coordinates, buttons A/B and uptime. `/data` JSON is polled every 150 ms; mic audio is streamed as 22.05 kHz 16-bit mono PCM on port 81 (`/audio`) and played/recorded in the browser with Web Audio. The watch screen shows a LIVE pill and live values.
